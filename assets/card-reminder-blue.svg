@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170" role="img" aria-label="Notification Reminder">
 <title>Notification Reminder</title>
-<rect width="440" height="170" rx="6" fill="#D84315"/>
+<rect width="440" height="170" rx="6" fill="#1565C0"/>
 <g transform="translate(24 27) scale(1.55)" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></g>
 <text x="76" y="47" fill="#ffffff" font-size="21" font-weight="700" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">Notification Reminder</text>
 <rect x="76.5" y="57.5" width="75" height="19" rx="2" fill="none" stroke="#ffffff" stroke-opacity="0.75"/>

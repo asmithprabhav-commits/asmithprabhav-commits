@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170" role="img" aria-label="Brute Force Detector">
 <title>Brute Force Detector</title>
-<rect width="440" height="170" rx="6" fill="#C62828"/>
+<rect width="440" height="170" rx="6" fill="#1565C0"/>
 <g transform="translate(24 27) scale(1.55)" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 L20 5 V11 C20 16 16.5 20 12 22 C7.5 20 4 16 4 11 V5 Z"/><path d="M8.5 12 L11 14.5 L15.5 9.5"/></g>
 <text x="76" y="47" fill="#ffffff" font-size="21" font-weight="700" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">Brute Force Detector</text>
 <rect x="76.5" y="57.5" width="83" height="19" rx="2" fill="none" stroke="#ffffff" stroke-opacity="0.75"/>
