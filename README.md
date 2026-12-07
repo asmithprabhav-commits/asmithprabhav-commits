@@ -42,7 +42,7 @@ I like turning ideas into **practical projects** and finding out how software ca
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,html,git,github,vscode&perline=6" alt="Python, C++, HTML, Git, GitHub, VS Code" />
+<img src="https://skillicons.dev/icons?i=python,cpp,html,sqlite,git,github,vscode&perline=7" alt="Python, C++, HTML, SQLite, Git, GitHub, VS Code" />
 
 </div>
 
@@ -54,6 +54,10 @@ I like turning ideas into **practical projects** and finding out how software ca
   <a href="https://github.com/asmithprabhav-commits/brute-force-detector-basic-model"><img src="assets/card-brute-force.svg" width="48%" alt="Brute Force Detector: a basic model for detecting brute force activity (Python)" /></a>
   <a href="https://github.com/asmithprabhav-commits/LINK-ANALYZER"><img src="assets/card-link-analyzer.svg" width="48%" alt="Link Analyzer: a Python tool for analyzing links" /></a>
 </p>
+<p align="center">
+  <a href="https://github.com/asmithprabhav-commits/securevault"><img src="assets/card-securevault.svg" width="48%" alt="SecureVault: login vault with bcrypt-hashed passwords, strength checks and audit logs (Python)" /></a>
+  <a href="https://github.com/asmithprabhav-commits/PASSWORD-MAKER"><img src="assets/card-password-maker.svg" width="48%" alt="Password Maker: encrypts and decrypts text with a shift cipher (C++)" /></a>
+</p>
 
 ## 🚀 Other builds
 
@@ -64,10 +68,6 @@ I like turning ideas into **practical projects** and finding out how software ca
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="" />
 
-<div align="center">
-
-> *"Keep building. Keep learning. Keep shipping."* ✨
-
-</div>
+<p align="center"><i>"Keep building. Keep learning. Keep shipping."</i> ✨</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="" />
