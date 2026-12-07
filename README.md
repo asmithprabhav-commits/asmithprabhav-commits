@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:36BCF7&height=230&section=header&text=Asmith%20Prabhav&fontSize=58&fontColor=ffffff&fontAlignY=40&desc=Builder%20%E2%80%A2%20Security%20Explorer%20%E2%80%A2%20Problem%20Solver&descAlignY=62&descSize=18&animation=twinkling" width="100%" alt="Asmith Prabhav" />
+﻿<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:36BCF7&height=230&section=header&text=Asmith%20Prabhav&fontSize=58&fontColor=ffffff&fontAlignY=40&desc=Builder%20%E2%80%A2%20Security%20Explorer%20%E2%80%A2%20Problem%20Solver&descAlignY=62&descSize=18&animation=twinkling" width="100%" alt="Asmith Prabhav" />
 
 <div align="center">
 
@@ -38,6 +38,12 @@ I like turning ideas into **practical projects** and finding out how software ca
   <img src="https://skillicons.dev/icons?i=python,cpp,html,sqlite,git,github,vscode&perline=7" alt="Python, C++, HTML, SQLite, Git, GitHub, VS Code" />
 </p>
 
+## `skills`
+
+<p align="center">
+  <img src="assets/skills-radar.svg" width="540" alt="Skills radar: projects using each skill. Python 5, Security 4, Web 4, Cryptography 2, Databases 2, C++ 1 (of 7)" />
+</p>
+
 ## `projects`
 
 <p align="center">
@@ -51,6 +57,12 @@ I like turning ideas into **practical projects** and finding out how software ca
 <p align="center">
   <a href="https://github.com/asmithprabhav-commits/my-portfolio"><img src="assets/card-portfolio-grey.svg" width="48%" alt="My Portfolio: a personal portfolio website (HTML)" /></a>
   <a href="https://github.com/asmithprabhav-commits/notification-reminder"><img src="assets/card-reminder-grey.svg" width="48%" alt="Notification Reminder: a desktop notification reminder built with Python" /></a>
+</p>
+
+## `activity`
+
+<p align="center">
+  <img src="assets/activity.svg" width="100%" alt="Weekly contributions over the last 12 months (line graph)" />
 </p>
 
 ---
