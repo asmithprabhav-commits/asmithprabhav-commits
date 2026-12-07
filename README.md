@@ -45,8 +45,8 @@ I like turning ideas into **practical projects** and finding out how software ca
   <a href="https://github.com/asmithprabhav-commits/LINK-ANALYZER"><img src="assets/card-link-analyzer.svg" width="48%" alt="Link Analyzer: a Python tool for analyzing links" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/asmithprabhav-commits/securevault"><img src="assets/card-securevault.svg" width="48%" alt="SecureVault: login vault with bcrypt-hashed passwords, strength checks and audit logs (Python)" /></a>
-  <a href="https://github.com/asmithprabhav-commits/PASSWORD-MAKER"><img src="assets/card-password-maker.svg" width="48%" alt="Password Maker: encrypts and decrypts text with a shift cipher (C++)" /></a>
+  <a href="https://github.com/asmithprabhav-commits/securevault"><img src="assets/card-securevault-flat.svg" width="48%" alt="SecureVault: login vault with bcrypt-hashed passwords, strength checks and audit logs (Python)" /></a>
+  <a href="https://github.com/asmithprabhav-commits/PASSWORD-MAKER"><img src="assets/card-password-maker-flat.svg" width="48%" alt="Password Maker: encrypts and decrypts text with a shift cipher (C++)" /></a>
 </p>
 
 ## `other builds`
