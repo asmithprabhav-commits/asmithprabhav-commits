@@ -41,16 +41,16 @@ I like turning ideas into **practical projects** and finding out how software ca
 ## `projects`
 
 <p align="center">
-  <a href="https://github.com/asmithprabhav-commits/brute-force-detector-basic-model"><img src="assets/card-brute-force-blue.svg" width="48%" alt="Brute Force Detector: a basic model for detecting brute force activity (Python)" /></a>
-  <a href="https://github.com/asmithprabhav-commits/LINK-ANALYZER"><img src="assets/card-link-analyzer-blue.svg" width="48%" alt="Link Analyzer: a Python tool for analyzing links" /></a>
+  <a href="https://github.com/asmithprabhav-commits/brute-force-detector-basic-model"><img src="assets/card-brute-force-grey.svg" width="48%" alt="Brute Force Detector: a basic model for detecting brute force activity (Python)" /></a>
+  <a href="https://github.com/asmithprabhav-commits/LINK-ANALYZER"><img src="assets/card-link-analyzer-grey.svg" width="48%" alt="Link Analyzer: a Python tool for analyzing links" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/asmithprabhav-commits/securevault"><img src="assets/card-securevault-blue.svg" width="48%" alt="SecureVault: login vault with bcrypt-hashed passwords, strength checks and audit logs (Python)" /></a>
-  <a href="https://github.com/asmithprabhav-commits/PASSWORD-MAKER"><img src="assets/card-password-maker-blue.svg" width="48%" alt="Password Maker: encrypts and decrypts text with a shift cipher (C++)" /></a>
+  <a href="https://github.com/asmithprabhav-commits/securevault"><img src="assets/card-securevault-grey.svg" width="48%" alt="SecureVault: login vault with bcrypt-hashed passwords, strength checks and audit logs (Python)" /></a>
+  <a href="https://github.com/asmithprabhav-commits/PASSWORD-MAKER"><img src="assets/card-password-maker-grey.svg" width="48%" alt="Password Maker: encrypts and decrypts text with a shift cipher (C++)" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/asmithprabhav-commits/my-portfolio"><img src="assets/card-portfolio-blue.svg" width="48%" alt="My Portfolio: a personal portfolio website (HTML)" /></a>
-  <a href="https://github.com/asmithprabhav-commits/notification-reminder"><img src="assets/card-reminder-blue.svg" width="48%" alt="Notification Reminder: a desktop notification reminder built with Python" /></a>
+  <a href="https://github.com/asmithprabhav-commits/my-portfolio"><img src="assets/card-portfolio-grey.svg" width="48%" alt="My Portfolio: a personal portfolio website (HTML)" /></a>
+  <a href="https://github.com/asmithprabhav-commits/notification-reminder"><img src="assets/card-reminder-grey.svg" width="48%" alt="Notification Reminder: a desktop notification reminder built with Python" /></a>
 </p>
 
 ---

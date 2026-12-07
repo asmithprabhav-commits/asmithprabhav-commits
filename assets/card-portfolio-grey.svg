@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170" role="img" aria-label="My Portfolio">
+<title>My Portfolio</title>
+<rect width="440" height="170" rx="6" fill="#E0E0E0"/>
+<g transform="translate(24 27) scale(1.55)" fill="none" stroke="#1A1A1A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></g>
+<text x="76" y="47" fill="#1A1A1A" font-size="21" font-weight="700" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">My Portfolio</text>
+<rect x="76.5" y="57.5" width="41" height="19" rx="2" fill="none" stroke="#1A1A1A" stroke-opacity="0.75"/>
+<text x="97" y="71" fill="#1A1A1A" font-size="10.5" font-weight="700" letter-spacing="1.4" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">WEB</text>
+<text x="26" y="100" fill="#1A1A1A" fill-opacity="0.92" font-size="14.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">A personal portfolio website.</text>
+<rect x="26" y="140" width="10" height="10" fill="#1A1A1A"/>
+<text x="44" y="149" fill="#1A1A1A" font-size="13.5" font-weight="600" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">HTML</text>
+<text x="416" y="149" fill="#1A1A1A" font-size="13.5" font-weight="600" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">View repo →</text>
+</svg>
