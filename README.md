@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Asmith Prabhav: Builder, Security Explorer, Problem Solver" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:36BCF7&height=230&section=header&text=Asmith%20Prabhav&fontSize=58&fontColor=ffffff&fontAlignY=40&desc=Builder%20%E2%80%A2%20Security%20Explorer%20%E2%80%A2%20Problem%20Solver&descAlignY=62&descSize=18&animation=twinkling" width="100%" alt="Asmith Prabhav" />
 
 <div align="center">
 
@@ -38,7 +38,7 @@ I like turning ideas into **practical projects** and finding out how software ca
   <img src="https://skillicons.dev/icons?i=python,cpp,html,sqlite,git,github,vscode&perline=7" alt="Python, C++, HTML, SQLite, Git, GitHub, VS Code" />
 </p>
 
-## `security lab`
+## `projects`
 
 <p align="center">
   <a href="https://github.com/asmithprabhav-commits/brute-force-detector-basic-model"><img src="assets/card-brute-force.svg" width="48%" alt="Brute Force Detector: a basic model for detecting brute force activity (Python)" /></a>
@@ -48,9 +48,6 @@ I like turning ideas into **practical projects** and finding out how software ca
   <a href="https://github.com/asmithprabhav-commits/securevault"><img src="assets/card-securevault-flat.svg" width="48%" alt="SecureVault: login vault with bcrypt-hashed passwords, strength checks and audit logs (Python)" /></a>
   <a href="https://github.com/asmithprabhav-commits/PASSWORD-MAKER"><img src="assets/card-password-maker-flat.svg" width="48%" alt="Password Maker: encrypts and decrypts text with a shift cipher (C++)" /></a>
 </p>
-
-## `other builds`
-
 <p align="center">
   <a href="https://github.com/asmithprabhav-commits/my-portfolio"><img src="assets/card-portfolio.svg" width="48%" alt="My Portfolio: a personal portfolio website (HTML)" /></a>
   <a href="https://github.com/asmithprabhav-commits/notification-reminder"><img src="assets/card-reminder.svg" width="48%" alt="Notification Reminder: a desktop notification reminder built with Python" /></a>
