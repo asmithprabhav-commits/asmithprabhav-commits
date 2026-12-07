@@ -43,11 +43,21 @@ I like turning ideas into practical projects and exploring how software can help
 | [My Portfolio](https://github.com/asmithprabhav-commits/my-portfolio) | A personal portfolio website. |
 | [Notification Reminder](https://github.com/asmithprabhav-commits/notification-reminder) | A desktop notification reminder built with Python. |
 
-## `github activity`
+## `now building`
 
 <div align="center">
 
-![GitHub contribution graph](https://ghchart.rshah.org/409ba5/asmithprabhav-commits)
+### 🎬 [Avishkar Reel Studio](https://github.com/asmithprabhav-commits/avishkar-reel-automation)
+
+**Paste a script and get a vertical reel:** original animated characters, a local AI voice and captions timed to every word.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+
+| ✍️ Script in | 🎭 Animated mascots | 🔊 Local AI voice | 💬 Word-timed captions | 🎞️ 1080×1920 MP4 out |
+| :---: | :---: | :---: | :---: | :---: |
 
 </div>
 
@@ -58,3 +68,5 @@ I like turning ideas into practical projects and exploring how software can help
 *Keep building. Keep learning. Keep shipping.* ✨
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:7C6CFF&height=120&section=footer" width="100%" alt="">
