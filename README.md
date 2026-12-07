@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:36BCF7&height=200&section=header&text=Asmith%20Prabhav&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Builder%20%E2%80%A2%20Security%20Explorer%20%E2%80%A2%20Problem%20Solver&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Asmith Prabhav" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:36BCF7&height=230&section=header&text=Asmith%20Prabhav&fontSize=58&fontColor=ffffff&fontAlignY=40&desc=Builder%20%E2%80%A2%20Security%20Explorer%20%E2%80%A2%20Problem%20Solver&descAlignY=62&descSize=18&animation=twinkling" width="100%" alt="Asmith Prabhav" />
 
 <div align="center">
 
@@ -12,13 +12,13 @@
 
 </div>
 
-<br/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="" />
 
 ## 🧭 About me
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="50%" valign="middle">
 
 I like turning ideas into **practical projects** and finding out how software can solve real problems. Most of what I build sits where **Python tools**, **web development** and **security** meet.
 
@@ -28,22 +28,15 @@ I like turning ideas into **practical projects** and finding out how software ca
 - 📚 Learning the loop: **build → test → improve**
 
 </td>
-<td width="42%" valign="top">
+<td width="50%" valign="middle">
 
-```python
-class Asmii:
-    focus    = ["Python", "C++", "Web"]
-    exploring = "Cybersecurity"
-    approach = "learn by building"
-    motto    = "Keep shipping."
-
-    def next_project(self):
-        return "something useful 🚀"
-```
+<img src="assets/terminal.svg" width="100%" alt="whoami: asmii, builder and security explorer. Focus: Python, C++, Web Development." />
 
 </td>
 </tr>
 </table>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="" />
 
 ## 🛠️ Toolbox
 
@@ -53,57 +46,23 @@ class Asmii:
 
 </div>
 
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="" />
+
 ## 🔐 Security lab
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ [Brute Force Detector](https://github.com/asmithprabhav-commits/brute-force-detector-basic-model)
-
-A basic model for **detecting brute force activity**.
-
-<img src="https://img.shields.io/badge/Security-Detection-C0392B?style=flat-square" alt="Detection" />
-
-</td>
-<td width="50%" valign="top">
-
-### 🔎 [Link Analyzer](https://github.com/asmithprabhav-commits/LINK-ANALYZER)
-
-A Python tool for **analyzing links**.
-
-<img src="https://img.shields.io/badge/Python-Tool-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python tool" />
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/asmithprabhav-commits/brute-force-detector-basic-model"><img src="assets/card-brute-force.svg" width="48%" alt="Brute Force Detector: a basic model for detecting brute force activity (Python)" /></a>
+  <a href="https://github.com/asmithprabhav-commits/LINK-ANALYZER"><img src="assets/card-link-analyzer.svg" width="48%" alt="Link Analyzer: a Python tool for analyzing links" /></a>
+</p>
 
 ## 🚀 Other builds
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <a href="https://github.com/asmithprabhav-commits/my-portfolio"><img src="assets/card-portfolio.svg" width="48%" alt="My Portfolio: a personal portfolio website (HTML)" /></a>
+  <a href="https://github.com/asmithprabhav-commits/notification-reminder"><img src="assets/card-reminder.svg" width="48%" alt="Notification Reminder: a desktop notification reminder built with Python" /></a>
+</p>
 
-### 💼 [My Portfolio](https://github.com/asmithprabhav-commits/my-portfolio)
-
-My **personal portfolio** website.
-
-<img src="https://img.shields.io/badge/Web-Portfolio-E34F26?style=flat-square&logo=html5&logoColor=white" alt="Web" />
-
-</td>
-<td width="50%" valign="top">
-
-### ⏰ [Notification Reminder](https://github.com/asmithprabhav-commits/notification-reminder)
-
-A **desktop notification reminder** built with Python.
-
-<img src="https://img.shields.io/badge/Python-Desktop-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python desktop" />
-
-</td>
-</tr>
-</table>
-
-<br/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="" />
 
 <div align="center">
 
