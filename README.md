@@ -6,7 +6,6 @@
 
 <a href="https://github.com/asmithprabhav-commits/my-portfolio"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/asmithprabhav-commits?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1565C0?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
-<img src="https://komarev.com/ghpvc/?username=asmithprabhav-commits&label=Profile%20views&color=C62828&style=flat-square" alt="Profile views" />
 
 </div>
 
