@@ -1,38 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170" role="img" aria-label="Brute Force Detector">
 <title>Brute Force Detector</title>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#0b1120"/><stop offset="1" stop-color="#1a1440"/>
-  </linearGradient>
-  <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="440" y2="0">
-    <stop offset="0" stop-color="#ff6b81"/><stop offset="0.5" stop-color="#ffb86b"/><stop offset="1" stop-color="#ff6b81"/>
-    <animate attributeName="x1" values="0;440;0" dur="6s" repeatCount="indefinite"/>
-    <animate attributeName="x2" values="440;880;440" dur="6s" repeatCount="indefinite"/>
-  </linearGradient>
-  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.09"/>
-    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-  </linearGradient>
-  <radialGradient id="glow" cx="0.12" cy="0.2" r="0.6">
-    <stop offset="0" stop-color="#ff6b81" stop-opacity="0.28"/><stop offset="1" stop-color="#ff6b81" stop-opacity="0"/>
-  </radialGradient>
-  <clipPath id="clip"><rect x="1.5" y="1.5" width="437" height="167" rx="16"/></clipPath>
-</defs>
-<rect x="1.5" y="1.5" width="437" height="167" rx="16" fill="url(#bg)"/>
-<g clip-path="url(#clip)">
-  <rect width="440" height="170" fill="url(#glow)"/>
-  <rect x="-160" y="-20" width="120" height="210" fill="url(#shine)" transform="skewX(-20)">
-    <animate attributeName="x" values="-160;600" dur="4.5s" repeatCount="indefinite"/>
-  </rect>
-</g>
-<rect x="1.5" y="1.5" width="437" height="167" rx="16" fill="none" stroke="url(#edge)" stroke-width="2.2"/>
-<circle cx="52" cy="50" r="26" fill="#ff6b81" fill-opacity="0.14" stroke="#ff6b81" stroke-opacity="0.55"/>
-<g transform="translate(34 32) scale(1.5)" fill="none" stroke="#ff6b81" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 L20 5 V11 C20 16 16.5 20 12 22 C7.5 20 4 16 4 11 V5 Z"/><path d="M8.5 12 L11 14.5 L15.5 9.5"/></g>
-<text x="92" y="47" fill="#ffffff" font-size="21" font-weight="700" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Brute Force Detector</text>
-<rect x="92" y="57" width="80" height="20" rx="10" fill="#ff6b81" fill-opacity="0.16" stroke="#ff6b81" stroke-opacity="0.5"/>
-<text x="132" y="71" fill="#ff6b81" font-size="11" font-weight="700" letter-spacing="1.2" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">SECURITY</text>
-<text x="30" y="104" fill="#c7d2fe" font-size="14.5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">A basic model for detecting</text><text x="30" y="125" fill="#c7d2fe" font-size="14.5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">brute force activity.</text>
-<circle cx="36" cy="148" r="6" fill="#3572A5"><animate attributeName="r" values="6;7.4;6" dur="2.4s" repeatCount="indefinite"/></circle>
-<text x="50" y="153" fill="#e2e8f0" font-size="13.5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Python</text>
-<text x="412" y="153" fill="#ff6b81" font-size="13.5" font-weight="600" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">View repo →</text>
+<rect width="440" height="170" rx="6" fill="#C62828"/>
+<g transform="translate(24 27) scale(1.55)" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 L20 5 V11 C20 16 16.5 20 12 22 C7.5 20 4 16 4 11 V5 Z"/><path d="M8.5 12 L11 14.5 L15.5 9.5"/></g>
+<text x="76" y="47" fill="#ffffff" font-size="21" font-weight="700" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">Brute Force Detector</text>
+<rect x="76.5" y="57.5" width="83" height="19" rx="2" fill="none" stroke="#ffffff" stroke-opacity="0.75"/>
+<text x="118" y="71" fill="#ffffff" font-size="10.5" font-weight="700" letter-spacing="1.4" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">SECURITY</text>
+<text x="26" y="100" fill="#ffffff" fill-opacity="0.92" font-size="14.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">A basic model for detecting</text><text x="26" y="121" fill="#ffffff" fill-opacity="0.92" font-size="14.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">brute force activity.</text>
+<rect x="26" y="140" width="10" height="10" fill="#ffffff"/>
+<text x="44" y="149" fill="#ffffff" font-size="13.5" font-weight="600" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">Python</text>
+<text x="416" y="149" fill="#ffffff" font-size="13.5" font-weight="600" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">View repo →</text>
 </svg>
