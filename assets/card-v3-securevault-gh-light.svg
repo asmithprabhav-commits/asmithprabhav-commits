@@ -5,7 +5,7 @@
 <text x="76" y="47" fill="#1f2328" font-size="21" font-weight="700" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">SecureVault</text>
 <rect x="76.5" y="57.5" width="83" height="19" rx="2" fill="none" stroke="#1f2328" stroke-opacity="0.75"/>
 <text x="118" y="71" fill="#1f2328" font-size="10.5" font-weight="700" letter-spacing="1.4" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">SECURITY</text>
-<text x="26" y="100" fill="#59636e" font-size="14.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">Login vault with bcrypt-hashed passwords,</text><text x="26" y="121" fill="#59636e" font-size="14.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">strength checks and audit logs.</text>
+<text x="26" y="100" fill="#59636e" font-size="14.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">bcrypt auth, lockout, role-based admin;</text><text x="26" y="121" fill="#59636e" font-size="14.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">self-audited: 5 vulnerabilities fixed.</text>
 <rect x="26" y="140" width="10" height="10" fill="#1f2328"/>
 <text x="44" y="149" fill="#1f2328" font-size="13.5" font-weight="600" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">Python</text>
 <text x="416" y="149" fill="#1f2328" font-size="13.5" font-weight="600" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">View repo →</text>

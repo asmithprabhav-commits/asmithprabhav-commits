@@ -33,23 +33,26 @@ I like turning ideas into **practical projects** and finding out how software ca
 
 ## `toolbox`
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,html,sqlite,git,github,vscode&perline=7" alt="Python, C++, HTML, SQLite, Git, GitHub, VS Code" />
-</p>
+| | |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js" alt="Python, C, C++, HTML, CSS, JavaScript" height="40" /> |
+| **Backend & data** | <img src="https://skillicons.dev/icons?i=fastapi,flask,sqlite" alt="FastAPI, Flask, SQLite" height="40" /> |
+| **Engineering** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,cmake,vscode" alt="Git, GitHub, GitHub Actions, Docker, CMake, VS Code" height="40" /> |
+| **Security practice** | Authentication hardening · log analysis & detection rules · phishing URL analysis · CodeQL / pip-audit in CI |
 
 ## `projects`
 
 <p align="center">
-  <a href="https://github.com/asmithprabhav-commits/brute-force-detector-basic-model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-brute-force-gh-dark.svg" /><img src="assets/card-brute-force-gh-light.svg" width="48%" alt="Brute Force Detector: a basic model for detecting brute force activity (Python)" /></picture></a>
-  <a href="https://github.com/asmithprabhav-commits/LINK-ANALYZER"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-link-analyzer-gh-dark.svg" /><img src="assets/card-link-analyzer-gh-light.svg" width="48%" alt="Link Analyzer: a Python tool for analyzing links" /></picture></a>
+  <a href="https://github.com/asmithprabhav-commits/LINK-ANALYZER"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-v3-link-analyzer-gh-dark.svg" /><img src="assets/card-v3-link-analyzer-gh-light.svg" width="48%" alt="Phishing URL Analyzer: explainable URL risk scoring with a FastAPI backend (Python)" /></picture></a>
+  <a href="https://github.com/asmithprabhav-commits/bRUTE-FORCE-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-v3-brute-force-gh-dark.svg" /><img src="assets/card-v3-brute-force-gh-light.svg" width="48%" alt="Brute-Force Monitor: detects login attacks in web and SSH logs, blocks IPs, sends alerts (Python)" /></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/asmithprabhav-commits/securevault"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-securevault-gh-dark.svg" /><img src="assets/card-securevault-gh-light.svg" width="48%" alt="SecureVault: login vault with bcrypt-hashed passwords, strength checks and audit logs (Python)" /></picture></a>
-  <a href="https://github.com/asmithprabhav-commits/PASSWORD-MAKER"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-password-maker-gh-dark.svg" /><img src="assets/card-password-maker-gh-light.svg" width="48%" alt="Password Maker: encrypts and decrypts text with a shift cipher (C++)" /></picture></a>
+  <a href="https://github.com/asmithprabhav-commits/securevault"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-v3-securevault-gh-dark.svg" /><img src="assets/card-v3-securevault-gh-light.svg" width="48%" alt="SecureVault: bcrypt authentication, lockout and role-based admin (Python)" /></picture></a>
+  <a href="https://github.com/asmithprabhav-commits/PASSWORD-MAKER"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-v3-caesar-gh-dark.svg" /><img src="assets/card-v3-caesar-gh-light.svg" width="48%" alt="Caesar Cipher: encrypt, decrypt and crack with frequency analysis (C++)" /></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/asmithprabhav-commits/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-gh-dark.svg" /><img src="assets/card-portfolio-gh-light.svg" width="48%" alt="My Portfolio: a personal portfolio website (HTML)" /></picture></a>
-  <a href="https://github.com/asmithprabhav-commits/notification-reminder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-reminder-gh-dark.svg" /><img src="assets/card-reminder-gh-light.svg" width="48%" alt="Notification Reminder: a desktop notification reminder built with Python" /></picture></a>
+  <a href="https://github.com/asmithprabhav-commits/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-v3-portfolio-gh-dark.svg" /><img src="assets/card-v3-portfolio-gh-light.svg" width="48%" alt="Portfolio Desktop: retro desktop GUI with demos and a live GitHub window (HTML)" /></picture></a>
+  <a href="https://github.com/asmithprabhav-commits/notification-reminder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-v3-reminder-gh-dark.svg" /><img src="assets/card-v3-reminder-gh-light.svg" width="48%" alt="Notification Reminder: cross-platform reminders with repeat and snooze (Python)" /></picture></a>
 </p>
 
 ---
