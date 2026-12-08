@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170" role="img" aria-label="My Portfolio">
-<title>My Portfolio</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170" role="img" aria-label="Portfolio Desktop">
+<title>Portfolio Desktop</title>
 <rect x="0.5" y="0.5" width="439" height="169" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
 <g transform="translate(24 27) scale(1.55)" fill="none" stroke="#1f2328" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></g>
-<text x="76" y="47" fill="#1f2328" font-size="21" font-weight="700" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">My Portfolio</text>
+<text x="76" y="47" fill="#1f2328" font-size="21" font-weight="700" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">Portfolio Desktop</text>
 <rect x="76.5" y="57.5" width="41" height="19" rx="2" fill="none" stroke="#1f2328" stroke-opacity="0.75"/>
 <text x="97" y="71" fill="#1f2328" font-size="10.5" font-weight="700" letter-spacing="1.4" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">WEB</text>
-<text x="26" y="100" fill="#59636e" font-size="14.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">A personal portfolio website.</text>
+<text x="26" y="100" fill="#59636e" font-size="14.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">A retro desktop GUI with in-browser</text><text x="26" y="121" fill="#59636e" font-size="14.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">demos and a live GitHub window.</text>
 <rect x="26" y="140" width="10" height="10" fill="#1f2328"/>
 <text x="44" y="149" fill="#1f2328" font-size="13.5" font-weight="600" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">HTML</text>
 <text x="416" y="149" fill="#1f2328" font-size="13.5" font-weight="600" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">View repo →</text>

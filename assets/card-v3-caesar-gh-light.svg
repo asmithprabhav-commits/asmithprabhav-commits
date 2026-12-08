@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170" role="img" aria-label="Password Maker">
-<title>Password Maker</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170" role="img" aria-label="Caesar Cipher">
+<title>Caesar Cipher</title>
 <rect x="0.5" y="0.5" width="439" height="169" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
 <g transform="translate(24 27) scale(1.55)" fill="none" stroke="#1f2328" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="4.5"/><path d="M10.7 12.3 L20 3"/><path d="M16 7 L19 10"/><path d="M18.5 4.5 L21 7"/></g>
-<text x="76" y="47" fill="#1f2328" font-size="21" font-weight="700" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">Password Maker</text>
+<text x="76" y="47" fill="#1f2328" font-size="21" font-weight="700" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">Caesar Cipher</text>
 <rect x="76.5" y="57.5" width="117" height="19" rx="2" fill="none" stroke="#1f2328" stroke-opacity="0.75"/>
 <text x="135" y="71" fill="#1f2328" font-size="10.5" font-weight="700" letter-spacing="1.4" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">CRYPTOGRAPHY</text>
-<text x="26" y="100" fill="#59636e" font-size="14.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">Encrypts and decrypts text with a</text><text x="26" y="121" fill="#59636e" font-size="14.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">shift cipher, keeping letter case.</text>
+<text x="26" y="100" fill="#59636e" font-size="14.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">Encrypt, decrypt and crack (frequency</text><text x="26" y="121" fill="#59636e" font-size="14.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">analysis) in C++17, sanitizer-tested.</text>
 <rect x="26" y="140" width="10" height="10" fill="#1f2328"/>
 <text x="44" y="149" fill="#1f2328" font-size="13.5" font-weight="600" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">C++</text>
 <text x="416" y="149" fill="#1f2328" font-size="13.5" font-weight="600" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">View repo →</text>
