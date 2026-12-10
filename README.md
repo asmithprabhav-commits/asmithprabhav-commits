@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=D32F2F&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+asmii;I+turn+ideas+into+working+software;Python+%2F+C%2B%2B+%2F+Web+Development;Exploring+cybersecurity%2C+one+build+at+a+time" alt="Typing introduction" />
 
-<a href="https://github.com/asmithprabhav-commits/my-portfolio"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://asmithprabhav-commits.github.io/my-portfolio/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/asmithprabhav-commits?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1565C0?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 
 </div>
